@@ -2,6 +2,13 @@
 
 Este relatório analisa o código fornecido para o gerenciamento de insumos em um hospital diagnóstico, detalhando a complexidade de cada função, as estruturas e algoritmos utilizados no contexto do problema, e as técnicas/tecnologias aplicadas, como busca binária, fila, pilha e ordenação Quick Sort.
 
+## Feito por:
+- Adolfo Kentaro Hada RM:556884
+- Bruno Otavio Santos de Oliveira RM:556196
+- Guilherme Flores Pereira de Almeida RM:554948
+- Luiz Fernando de Aragão Souza RM:555561
+- Marcello Freitas Moreira RM:557531
+
 ## Contexto do Problema
 
 O sistema gerencia o consumo diário de insumos em unidades de diagnóstico, armazenando informações como nome, quantidade consumida, data de consumo e validade. Os insumos são organizados em uma lista de dicionários, e o programa utiliza:
